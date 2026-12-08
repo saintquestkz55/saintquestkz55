@@ -1,16 +1,13 @@
-## Hi there 👋
+## just saintquestkz55, writing code 👋
 
-<!--
-**saintquestkz55/saintquestkz55** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps enthusiast automating infrastructure and CI/CD pipelines. Based in Malaysia.
 
-Here are some ideas to get you started:
+- 🤔 Thinking about container orchestration
+- 📫 How to reach me: **@saintquestkz55** on GitHub
+- 🌱 Learning GitHub Actions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=saintquestkz55&hide_border=true&theme=xcode" alt="Contribution graph" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=saintquestkz55&hide_border=true&theme=highcontrast" alt="Commit streak" />
+
+<img src="https://img.shields.io/badge/GitHub%20Actions-fb923c?style=for-the-badge&logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Docker-fb923c?style=for-the-badge&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Terraform-fb923c?style=for-the-badge&logoColor=white" alt="Terraform" />
